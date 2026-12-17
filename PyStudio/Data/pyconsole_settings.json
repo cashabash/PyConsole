@@ -1,0 +1,7 @@
+{
+  "auto_update_libs": true,
+  "update_mode": "selected",
+  "selected_libs": [
+    "https://github.com/cashabash/Capris-lib-text-engine-/archive/refs/heads/main.zip"
+  ]
+}
